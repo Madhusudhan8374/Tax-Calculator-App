@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 {
+  margin-top: 40px;
+}
+
+form {
+  margin: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background-color: #00c853;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #009624;
+}
+
+#toggleTheme {
+  background-color: #ff9800;
+  margin-bottom: 20px;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  text-align: left;
+  display: inline-block;
+}
+
+canvas {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Dark Mode */
+body.dark {
+  background: linear-gradient(135deg, #000000, #434343);
+  color: #e0e0e0;
+}
+
+body.dark form {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body.dark button {
+  background-color: #2196f3;
+}
+
+body.dark button:hover {
+  background-color: #1565c0;
+}
+
+body.dark #toggleTheme {
+  background-color: #9c27b0;
+}
+
+
+
+
