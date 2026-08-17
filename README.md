@@ -29,5 +29,9 @@ A simple web application to calculate income tax based on Indian tax slabs.
 2. Open `index.html` in browser
 3. Enter income → click **Calculate Tax**
 
+## ⚠️ Note
+The GitHub Pages demo shows only the **front‑end** of the Income Tax Calculator.  
+For full backend functionality (Spring Boot, microservices, database integration), please clone the repository and run it locally.
+
 ## ✨ Author
 Developed by Madhu Sudhan
